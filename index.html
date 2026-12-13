@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="pl" data-temat="papier">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title data-en="Nikodem Borkała – developer and photographer">Nikodem Borkała – programista i fotograf</title>
+  <meta name="description" content="Portfolio Nikodema Borkały: student informatyki na AGH w Krakowie, programista i fotograf."
+        data-en-content="Portfolio of Nikodem Borkała: computer science student at AGH University of Krakow, developer and photographer.">
+  <meta name="theme-color" content="#f5f4f2">
+  <!-- Podgląd linku w komunikatorach i na LinkedIn: nie czyta skryptów, więc jest wspólny dla obu języków. Adres: plik .env -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://nborkala.github.io/">
+  <meta property="og:title" content="Nikodem Borkała">
+  <meta property="og:description" content="Programista i fotograf · Developer and photographer">
+  <meta property="og:image" content="https://nborkala.github.io/img/podglad-linku.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230f0f0f'/%3E%3Cpath d='M16 25V8M8.5 15.5 16 8l7.5 7.5' fill='none' stroke='%23f5f4f2' stroke-width='2.4'/%3E%3C/svg%3E">
+  <link rel="preload" href="./fonts/gambarino-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./fonts/instrument-italic-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <script>
+    // Język ustalony przed pierwszym malowaniem, żeby polski tekst nie mignął w wersji angielskiej.
+    // Kolejność: adres z ?lang=en, potem ostatni wybór, na końcu polski.
+    (function () {
+      var j = new URLSearchParams(location.search).get('lang')
+      try { j = j || localStorage.getItem('jezyk') } catch (e) {}
+      if (j === 'en') document.documentElement.lang = 'en'
+    })()
+  </script>
+  <script type="module" crossorigin src="./assets/index-CdhuHs5A.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BxtMmX65.css">
+</head>
+<body>
+  <!-- Dwa języki: polski jest w treści, angielski w atrybucie data-en tego samego elementu
+       (data-en-alt, data-en-aria-label itd. dla atrybutów). Zmieniając tekst, popraw oba. -->
+  <a class="pomin" href="#o-mnie" data-en="Skip to content">Przejdź do treści</a>
+
+  <header class="gora">
+    <div class="gora__lewa">
+      <a class="gora__znak" href="#start" aria-label="Wróć na górę" data-en-aria-label="Back to top">
+        <svg viewBox="0 0 24 28" aria-hidden="true"><path d="M12 27V2M2 12 12 2l10 10"/></svg>
+      </a>
+      <div class="jezyk" role="group" aria-label="Język strony" data-en-aria-label="Page language">
+        <button type="button" data-jezyk="pl" lang="pl" aria-label="Polski" aria-pressed="true">PL</button>
+        <button type="button" data-jezyk="en" lang="en" aria-label="English" aria-pressed="false">EN</button>
+      </div>
+    </div>
+    <span class="gora__rola">Developer</span>
+    <a class="gora__agh" href="https://www.agh.edu.pl" data-en-href="https://www.agh.edu.pl/en" target="_blank" rel="noreferrer" aria-label="Akademia Górniczo-Hutnicza w Krakowie" data-en-aria-label="AGH University of Krakow">AGH</a>
+  </header>
+
+  <!-- Pasek „Jestem …” jest przyklejony do ekranu; treść dla czytników niosą nagłówki sekcji. -->
+  <div class="pasek" aria-hidden="true">
+    <div class="pasek__linia">
+      <span class="pasek__jestem">Jestem</span>
+      <span class="pasek__slowo"></span>
+    </div>
+  </div>
+
+  <main>
+    <section class="hero" id="start" data-temat="papier" data-slowo="Nikodem Borkała">
+      <h1 class="nazwisko" data-lita aria-label="Nikodem Borkała">
+        <span class="nazwisko__maska"><span>Nikodem</span></span>
+        <span class="nazwisko__maska"><span>Borkała</span></span>
+      </h1>
+      <div class="hero__dol siatka">
+        <nav class="hero__spis" aria-label="Sekcje" data-en-aria-label="Sections" data-lita>
+          <a href="#o-mnie" data-en="About me">O mnie</a>
+          <a href="#programowanie" data-en="Programming">Programowanie</a>
+          <a href="#fotografia" data-en="Photography">Fotografia</a>
+        </nav>
+        <p class="hero__opis" data-lita data-en="I write software that solves my own problems. After&nbsp;hours I climb, take photos and do soo much more.">Piszę programy, które rozwiązują moje własne problemy. Po godzinach wspinam się, robię zdjęcia i duużo więcej.</p>
+      </div>
+    </section>
+
+    <section class="omnie" id="o-mnie" data-temat="papier" data-slowo="Nikodem Borkała">
+      <h2 class="niewidoczne" data-en="About me">O mnie</h2>
+      <p class="omnie__zdanie" data-lita data-zapalaj data-en="I study computer science at AGH in&nbsp;Kraków. I’m most at home where fast C++ or Python code creates real solutions.">Studiuję informatykę na AGH w Krakowie. Najbliżej mi do miejsca, w którym szybki kod w C++ lub Pythonie tworzy realne rozwiązania.</p>
+      <div class="omnie__szczegoly siatka">
+        <figure class="portret" data-lita>
+          <div class="portret__kadr">
+            <img src="./img/portret-1200.webp" srcset="img/portret-640.webp 640w, img/portret-1200.webp 1200w, img/portret-1600.webp 1600w" sizes="(max-width: 760px) 92vw, 34vw" width="1200" height="1500" alt="Nikodem Borkała, czarno-biały portret: ciemna koszulka polo, skrzyżowane ręce, zegarek na przegubie" data-en-alt="Nikodem Borkała, black and white portrait: dark polo shirt, arms crossed, a watch on the wrist" loading="lazy">
+          </div>
+        </figure>
+        <div class="omnie__tekst" data-lita>
+          <p data-en="I code for a simple reason: something gets in my way, or I have a new idea.">Programuję z prostego powodu: coś mi przeszkadza albo mam nowy pomysł.</p>
+          <p data-en="Right now I’m working on an app for rapid construction estimates, with an engine that handles dynamic pricing and material calculations.">Teraz pracuję nad aplikacją do szybkich kosztorysów budowlanych, z silnikiem, który liczy zmienne ceny i zużycie materiałów.</p>
+          <a class="strzalka" href="https://github.com/nborkala" target="_blank" rel="noreferrer">GitHub<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2 10h15M11 4l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="programowanie" id="programowanie" data-temat="tusz" data-slowo="programistą" data-en-data-slowo="a developer">
+      <h2 class="niewidoczne" data-en="Programming. I’m a developer">Programowanie. Jestem programistą</h2>
+      <div class="wstep" data-wstep></div>
+
+      <article class="projekt">
+        <h3 class="projekt__tytul" data-lita data-en="Magnetic field">Pole magnetyczne</h3>
+        <div class="siatka projekt__siatka">
+          <div class="ekran" data-lita>
+            <video muted loop playsinline preload="none" poster="./media/pole-magnetyczne.webp" data-klip="pole-magnetyczne" width="1280" height="800" aria-label="Animacja: opiłki żelaza układają się wzdłuż linii pola kwadrupola, solenoidu i dipola" data-en-aria-label="Animation: iron filings line up along the field lines of a quadrupole, a solenoid and a dipole"></video>
+          </div>
+          <div class="projekt__opis" data-lita>
+            <p data-en="A magnetic field simulation that runs in the browser. Pick a dipole, quadrupole or solenoid, set the current and the number of turns, and thousands of particles line up along the field lines.">Symulacja pola magnetycznego w przeglądarce. Wybierasz dipol, kwadrupol albo solenoid, ustawiasz prąd i liczbę zwojów, a tysiące cząstek ustawia się wzdłuż linii pola.</p>
+            <p data-en="The field comes from the Biot–Savart law, computed segment by segment along the wire. The code is C++ and OpenGL, compiled to WebAssembly for the browser.">Pole liczy prawo Biota–Savarta, odcinek po odcinku przewodu. Kod jest w C++ i OpenGL, a do przeglądarki trafia jako WebAssembly.</p>
+            <dl class="metka">
+              <div><dt data-en="Code">Kod</dt><dd>C++, OpenGL, GLSL</dd></div>
+              <div><dt data-en="Build">Kompilacja</dt><dd>Emscripten, WebAssembly</dd></div>
+            </dl>
+            <a class="strzalka" href="https://magnetic-field-simulator.netlify.app/" target="_blank" rel="noreferrer"><span data-en="Run the simulation">Uruchom symulację</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2 10h15M11 4l6 6-6 6"/></svg></a>
+            <a class="strzalka" href="https://github.com/nborkala/MagneticFieldSimulation" target="_blank" rel="noreferrer"><span data-en="Source code">Kod źródłowy</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2 10h15M11 4l6 6-6 6"/></svg></a>
+          </div>
+        </div>
+      </article>
+
+      <article class="projekt">
+        <h3 class="projekt__tytul" data-lita data-en="Climbing log">Dziennik wspinacza</h3>
+        <div class="siatka projekt__siatka">
+          <div class="ekran" data-lita>
+            <video muted loop playsinline preload="none" poster="./media/dziennik-wspinacza.webp" data-klip="dziennik-wspinacza" width="1280" height="800" aria-label="Animacja: czerwona linia drogi wspinaczkowej rośnie po skale aż do stanowiska, potem przejście trafia do dziennika" data-en-aria-label="Animation: a red route line climbs the rock up to the anchor, then the ascent goes into the log"></video>
+          </div>
+          <div class="projekt__opis" data-lita>
+            <p data-en="An app I needed myself: one place for all my ascents. Route, style, number of attempts, rating and notes, with crag and sector filtering.">Aplikacja, której sam potrzebowałem: jedno miejsce na wszystkie przejścia. Droga, styl, liczba prób, ocena i notatka, z filtrowaniem po rejonie i sektorze.</p>
+            <p data-en="It adds up the meters climbed and the stats for each style, shows the weather at a chosen crag and pulls in the latest articles from wspinanie.pl.">Liczy przewspinane metry i statystyki stylów, pokazuje pogodę w wybranym rejonie i świeże artykuły z wspinanie.pl.</p>
+            <dl class="metka">
+              <div><dt>Frontend</dt><dd>React, Vite</dd></div>
+              <div><dt>Backend</dt><dd>Python, FastAPI, MySQL</dd></div>
+              <div><dt data-en="Setup">Start</dt><dd>Docker Compose</dd></div>
+            </dl>
+            <a class="strzalka" href="https://github.com/nborkala/climbing-log-app" target="_blank" rel="noreferrer"><span data-en="Source code">Kod źródłowy</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2 10h15M11 4l6 6-6 6"/></svg></a>
+          </div>
+        </div>
+      </article>
+
+      <div class="warsztat siatka">
+        <h3 class="warsztat__tytul" data-lita data-en="What I work with">Na czym pracuję</h3>
+        <dl class="warsztat__lista" data-lita>
+          <div><dt data-en="Low level and graphics">Niski poziom i grafika</dt><dd>C++, C, OpenGL, GLSL, WebAssembly, Emscripten, CMake</dd></div>
+          <div><dt data-en="Backend and data">Backend i dane</dt><dd>Python, FastAPI, MySQL, Pandas, NumPy</dd></div>
+          <div><dt data-en="Scientific computing">Obliczenia naukowe</dt><dd data-en="Differential equations, linear algebra, quadratures, interpolation, approximation">Równania różniczkowe, algebra liniowa, kwadratury, interpolacja, aproksymacja</dd></div>
+          <div><dt data-en="Tools">Narzędzia</dt><dd>Linux, Git, GCC, GDB, Docker</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="fotografia" id="fotografia" data-temat="papier" data-slowo="fotografem" data-en-data-slowo="a photographer">
+      <h2 class="niewidoczne" data-en="Photography. I’m a photographer">Fotografia. Jestem fotografem</h2>
+      <div class="wstep" data-wstep>
+        <div class="wstep__dol siatka">
+          <p data-en="Street photography is what I love most. A street, a temple, a crowd in the rain: no frame ever happens twice.">Najbardziej lubię fotografię uliczną. Ulica, świątynia, tłum w deszczu: taki kadr nie zdarzy się drugi raz.</p>
+        </div>
+      </div>
+      <div class="tor" data-tor>
+        <div class="scena">
+          <div class="scena__bryla" data-lita></div>
+          <canvas class="scena__plotno" aria-hidden="true"></canvas>
+          <div class="scena__dol">
+            <button class="dzwiek" type="button" aria-pressed="false"><span class="dzwiek__kropka" aria-hidden="true"></span><span class="dzwiek__napis">Włącz dźwięk</span></button>
+            <div class="kadry">
+              <p class="kadry__podpis" aria-live="polite"></p>
+              <button class="kadry__guzik" type="button" data-krok="-1" aria-label="Poprzednie zdjęcie" data-en-aria-label="Previous photo"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M18 10H3M9 4l-6 6 6 6"/></svg></button>
+              <button class="kadry__guzik" type="button" data-krok="1" aria-label="Następne zdjęcie" data-en-aria-label="Next photo"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2 10h15M11 4l6 6-6 6"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="kontakt" id="kontakt" data-temat="papier" data-bez-paska>
+      <h2 class="kontakt__tytul"><a href="mailto:nborkala@student.agh.edu.pl" data-en="Let’s get in touch">Porozmawiajmy</a></h2>
+      <div class="kontakt__linki">
+        <a href="mailto:nborkala@student.agh.edu.pl">nborkala@student.agh.edu.pl</a>
+        <a href="https://github.com/nborkala" target="_blank" rel="noreferrer">GitHub</a>
+      </div>
+      <footer class="stopka"><span>Nikodem Borkała</span><span>Kraków</span><span>2026</span></footer>
+    </section>
+  </main>
+
+  <div class="mrok" aria-hidden="true"></div>
+  <div class="ziarno" aria-hidden="true"></div>
+</body>
+</html>
